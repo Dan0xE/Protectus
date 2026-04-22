@@ -1,5 +1,10 @@
 # Protectus
 
+> [!IMPORTANT]
+> I've decided to archive this repository after a dispute with Ivan, who runs VMPSoft (the company behind VMProtect).
+> He didn't like his stuff getting devirted.
+
+![Ivan Message](assets/ivan.png)
 
 ## Supported functions
 
